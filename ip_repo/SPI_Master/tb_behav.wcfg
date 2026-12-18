@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="3,617.782 ns"></ZoomStartTime>
+      <ZoomEndTime time="3,735.644 ns"></ZoomEndTime>
+      <Cursor1Time time="3,716.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="628"></NameColumnWidth>
+      <ValueColumnWidth column_width="116"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="53" />
+   <wvobject fp_name="/tb/miso" type="logic">
+      <obj_property name="ElementShortName">miso</obj_property>
+      <obj_property name="ObjectShortName">miso</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/cs_n" type="logic">
+      <obj_property name="ElementShortName">cs_n</obj_property>
+      <obj_property name="ObjectShortName">cs_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/sclk" type="logic">
+      <obj_property name="ElementShortName">sclk</obj_property>
+      <obj_property name="ObjectShortName">sclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/mosi" type="logic">
+      <obj_property name="ElementShortName">mosi</obj_property>
+      <obj_property name="ObjectShortName">mosi</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_araddr_in" type="array">
+      <obj_property name="ElementShortName">s_axi_araddr_in[4:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_araddr_in[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_araddr_out" type="array">
+      <obj_property name="ElementShortName">s_axi_araddr_out[4:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_araddr_out[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_arvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi_arvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi_arvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_rvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi_rvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi_rvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_rdata_in" type="array">
+      <obj_property name="ElementShortName">s_axi_rdata_in[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_rdata_in[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_rdata_out" type="array">
+      <obj_property name="ElementShortName">s_axi_rdata_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_rdata_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_rready" type="logic">
+      <obj_property name="ElementShortName">s_axi_rready</obj_property>
+      <obj_property name="ObjectShortName">s_axi_rready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_arready" type="logic">
+      <obj_property name="ElementShortName">s_axi_arready</obj_property>
+      <obj_property name="ObjectShortName">s_axi_arready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_rresp" type="array">
+      <obj_property name="ElementShortName">s_axi_rresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_rresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/start_read" type="logic">
+      <obj_property name="ElementShortName">start_read</obj_property>
+      <obj_property name="ObjectShortName">start_read</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/start_write" type="logic">
+      <obj_property name="ElementShortName">start_write</obj_property>
+      <obj_property name="ObjectShortName">start_write</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/temp_reset_read" type="logic">
+      <obj_property name="ElementShortName">temp_reset_read</obj_property>
+      <obj_property name="ObjectShortName">temp_reset_read</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/temp_reset_write" type="logic">
+      <obj_property name="ElementShortName">temp_reset_write</obj_property>
+      <obj_property name="ObjectShortName">temp_reset_write</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/temp_axi_reset" type="logic">
+      <obj_property name="ElementShortName">temp_axi_reset</obj_property>
+      <obj_property name="ObjectShortName">temp_axi_reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/global_reset" type="logic">
+      <obj_property name="ElementShortName">global_reset</obj_property>
+      <obj_property name="ObjectShortName">global_reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/reset_read" type="logic">
+      <obj_property name="ElementShortName">reset_read</obj_property>
+      <obj_property name="ObjectShortName">reset_read</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/reset_write" type="logic">
+      <obj_property name="ElementShortName">reset_write</obj_property>
+      <obj_property name="ObjectShortName">reset_write</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/AXI_RESET_N" type="logic">
+      <obj_property name="ElementShortName">AXI_RESET_N</obj_property>
+      <obj_property name="ObjectShortName">AXI_RESET_N</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/read_valid" type="logic">
+      <obj_property name="ElementShortName">read_valid</obj_property>
+      <obj_property name="ObjectShortName">read_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/busy_read" type="logic">
+      <obj_property name="ElementShortName">busy_read</obj_property>
+      <obj_property name="ObjectShortName">busy_read</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/busy_write" type="logic">
+      <obj_property name="ElementShortName">busy_write</obj_property>
+      <obj_property name="ObjectShortName">busy_write</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/FPGA_REV_REG" type="array">
+      <obj_property name="ElementShortName">FPGA_REV_REG[31:0]</obj_property>
+      <obj_property name="ObjectShortName">FPGA_REV_REG[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/SPI_RST_REG" type="array">
+      <obj_property name="ElementShortName">SPI_RST_REG[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SPI_RST_REG[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/SPI_CTRL_REG" type="array">
+      <obj_property name="ElementShortName">SPI_CTRL_REG[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SPI_CTRL_REG[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/SPI_STATUS_REG" type="array">
+      <obj_property name="ElementShortName">SPI_STATUS_REG[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SPI_STATUS_REG[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/SPI_TX_REG" type="array">
+      <obj_property name="ElementShortName">SPI_TX_REG[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SPI_TX_REG[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/SPI_RX_REG" type="array">
+      <obj_property name="ElementShortName">SPI_RX_REG[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SPI_RX_REG[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/SPI_CLK_DIV_REG" type="array">
+      <obj_property name="ElementShortName">SPI_CLK_DIV_REG[31:0]</obj_property>
+      <obj_property name="ObjectShortName">SPI_CLK_DIV_REG[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_awaddr_in" type="array">
+      <obj_property name="ElementShortName">s_axi_awaddr_in[4:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_awaddr_in[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_wdata_in" type="array">
+      <obj_property name="ElementShortName">s_axi_wdata_in[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_wdata_in[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_wstrb_in" type="array">
+      <obj_property name="ElementShortName">s_axi_wstrb_in[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_wstrb_in[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_awaddr_out" type="array">
+      <obj_property name="ElementShortName">s_axi_awaddr_out[4:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_awaddr_out[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_wdata_out" type="array">
+      <obj_property name="ElementShortName">s_axi_wdata_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_wdata_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_wstrb_out" type="array">
+      <obj_property name="ElementShortName">s_axi_wstrb_out[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_wstrb_out[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_awvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi_awvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi_awvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_wvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi_wvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi_wvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_bvalid" type="logic">
+      <obj_property name="ElementShortName">s_axi_bvalid</obj_property>
+      <obj_property name="ObjectShortName">s_axi_bvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_awready" type="logic">
+      <obj_property name="ElementShortName">s_axi_awready</obj_property>
+      <obj_property name="ObjectShortName">s_axi_awready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_wready" type="logic">
+      <obj_property name="ElementShortName">s_axi_wready</obj_property>
+      <obj_property name="ObjectShortName">s_axi_wready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_bready" type="logic">
+      <obj_property name="ElementShortName">s_axi_bready</obj_property>
+      <obj_property name="ObjectShortName">s_axi_bready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/s_axi_bresp" type="array">
+      <obj_property name="ElementShortName">s_axi_bresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">s_axi_bresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/CLK_PERIOD" type="other">
+      <obj_property name="ElementShortName">CLK_PERIOD</obj_property>
+      <obj_property name="ObjectShortName">CLK_PERIOD</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/C_S_AXI_DATA_WIDTH" type="other">
+      <obj_property name="ElementShortName">C_S_AXI_DATA_WIDTH</obj_property>
+      <obj_property name="ObjectShortName">C_S_AXI_DATA_WIDTH</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/C_S_AXI_ADDR_WIDTH" type="other">
+      <obj_property name="ElementShortName">C_S_AXI_ADDR_WIDTH</obj_property>
+      <obj_property name="ObjectShortName">C_S_AXI_ADDR_WIDTH</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="group329" type="group">
+      <obj_property name="label">fsm</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/sys_clk" type="logic">
+         <obj_property name="ElementShortName">sys_clk</obj_property>
+         <obj_property name="ObjectShortName">sys_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/sys_rst_n" type="logic">
+         <obj_property name="ElementShortName">sys_rst_n</obj_property>
+         <obj_property name="ObjectShortName">sys_rst_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/spi_en" type="logic">
+         <obj_property name="ElementShortName">spi_en</obj_property>
+         <obj_property name="ObjectShortName">spi_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/start" type="logic">
+         <obj_property name="ElementShortName">start</obj_property>
+         <obj_property name="ObjectShortName">start</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/fall_en" type="logic">
+         <obj_property name="ElementShortName">fall_en</obj_property>
+         <obj_property name="ObjectShortName">fall_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/rise_en" type="logic">
+         <obj_property name="ElementShortName">rise_en</obj_property>
+         <obj_property name="ObjectShortName">rise_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/sclk" type="logic">
+         <obj_property name="ElementShortName">sclk</obj_property>
+         <obj_property name="ObjectShortName">sclk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/clk_div_en" type="logic">
+         <obj_property name="ElementShortName">clk_div_en</obj_property>
+         <obj_property name="ObjectShortName">clk_div_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/load" type="logic">
+         <obj_property name="ElementShortName">load</obj_property>
+         <obj_property name="ObjectShortName">load</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/latch_rx" type="logic">
+         <obj_property name="ElementShortName">latch_rx</obj_property>
+         <obj_property name="ObjectShortName">latch_rx</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/assert_cs" type="logic">
+         <obj_property name="ElementShortName">assert_cs</obj_property>
+         <obj_property name="ObjectShortName">assert_cs</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/deassert_cs" type="logic">
+         <obj_property name="ElementShortName">deassert_cs</obj_property>
+         <obj_property name="ObjectShortName">deassert_cs</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/busy" type="logic">
+         <obj_property name="ElementShortName">busy</obj_property>
+         <obj_property name="ObjectShortName">busy</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/done" type="logic">
+         <obj_property name="ElementShortName">done</obj_property>
+         <obj_property name="ObjectShortName">done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/curr_state" type="other">
+         <obj_property name="ElementShortName">curr_state</obj_property>
+         <obj_property name="ObjectShortName">curr_state</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_fsm_inst/counter" type="array">
+         <obj_property name="ElementShortName">counter[3:0]</obj_property>
+         <obj_property name="ObjectShortName">counter[3:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group346" type="group">
+      <obj_property name="label">ctrl</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_cs_ctrl_inst/sys_clk" type="logic">
+         <obj_property name="ElementShortName">sys_clk</obj_property>
+         <obj_property name="ObjectShortName">sys_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_cs_ctrl_inst/sys_rst_n" type="logic">
+         <obj_property name="ElementShortName">sys_rst_n</obj_property>
+         <obj_property name="ObjectShortName">sys_rst_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_cs_ctrl_inst/assert_cs" type="logic">
+         <obj_property name="ElementShortName">assert_cs</obj_property>
+         <obj_property name="ObjectShortName">assert_cs</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_cs_ctrl_inst/deassert_cs" type="logic">
+         <obj_property name="ElementShortName">deassert_cs</obj_property>
+         <obj_property name="ObjectShortName">deassert_cs</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_cs_ctrl_inst/cs_n" type="logic">
+         <obj_property name="ElementShortName">cs_n</obj_property>
+         <obj_property name="ObjectShortName">cs_n</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group352" type="group">
+      <obj_property name="label">clk_div</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_clk_div_inst/sys_clk" type="logic">
+         <obj_property name="ElementShortName">sys_clk</obj_property>
+         <obj_property name="ObjectShortName">sys_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_clk_div_inst/sys_rst_n" type="logic">
+         <obj_property name="ElementShortName">sys_rst_n</obj_property>
+         <obj_property name="ObjectShortName">sys_rst_n</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_clk_div_inst/clk_div" type="array">
+         <obj_property name="ElementShortName">clk_div[7:0]</obj_property>
+         <obj_property name="ObjectShortName">clk_div[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_clk_div_inst/en" type="logic">
+         <obj_property name="ElementShortName">en</obj_property>
+         <obj_property name="ObjectShortName">en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_clk_div_inst/fall_en" type="logic">
+         <obj_property name="ElementShortName">fall_en</obj_property>
+         <obj_property name="ObjectShortName">fall_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_clk_div_inst/rise_en" type="logic">
+         <obj_property name="ElementShortName">rise_en</obj_property>
+         <obj_property name="ObjectShortName">rise_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_clk_div_inst/spi_counter" type="array">
+         <obj_property name="ElementShortName">spi_counter[7:0]</obj_property>
+         <obj_property name="ObjectShortName">spi_counter[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_clk_div_inst/phase_bit" type="logic">
+         <obj_property name="ElementShortName">phase_bit</obj_property>
+         <obj_property name="ObjectShortName">phase_bit</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_clk_div_inst/internal_fall_en" type="logic">
+         <obj_property name="ElementShortName">internal_fall_en</obj_property>
+         <obj_property name="ObjectShortName">internal_fall_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/spi_master_v1_0_s00_axi_inst/spi_master_inst/spi_clk_div_inst/internal_rise_en" type="logic">
+         <obj_property name="ElementShortName">internal_rise_en</obj_property>
+         <obj_property name="ObjectShortName">internal_rise_en</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>

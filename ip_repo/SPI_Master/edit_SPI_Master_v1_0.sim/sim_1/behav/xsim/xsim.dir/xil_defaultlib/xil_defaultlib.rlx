@@ -1,0 +1,13 @@
+0.7
+2020.2
+Oct 13 2023
+20:47:58
+C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/hdl/SPI_Master_v1_0_S00_AXI.vhd,1797445890,vhdl2008,C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/src/tb.vhd,,,spi_master_v1_0_s00_axi,,,,,,,,
+C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/src/AXI_Read_FSM.vhd,1797458674,vhdl2008,C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/src/tb.vhd,,,axi_read_fsm,,,,,,,,
+C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/src/AXI_Write_FSM.vhd,1797446526,vhdl2008,C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/src/tb.vhd,,,axi_write_fsm,,,,,,,,
+C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/src/spi_clk_div.vhd,1797442898,vhdl2008,C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/src/spi_master.vhd,,,spi_clk_div,,,,,,,,
+C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/src/spi_cs_ctrl.vhd,1797442898,vhdl2008,C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/src/spi_master.vhd,,,spi_cs_ctrl,,,,,,,,
+C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/src/spi_fsm.vhd,1797442898,vhdl2008,C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/src/spi_master.vhd,,,spi_fsm,,,,,,,,
+C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/src/spi_master.vhd,1797442898,vhdl2008,C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/hdl/SPI_Master_v1_0_S00_AXI.vhd,,,spi_master,,,,,,,,
+C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/src/spi_shift_reg.vhd,1797442898,vhdl2008,C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/src/spi_master.vhd,,,spi_shift_reg,,,,,,,,
+C:/Users/Shanti/Desktop/ip_repo/SPI_Master_1_0/src/tb.vhd,1797458999,vhdl2008,,,,tb,,,,,,,,

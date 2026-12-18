@@ -1,0 +1,14 @@
+# compile vhdl design source files
+vhdl2008 xil_defaultlib  \
+"../../../../SPI_Master_1_0/src/AXI_Read_FSM.vhd" \
+"../../../../SPI_Master_1_0/src/AXI_Write_FSM.vhd" \
+"../../../../SPI_Master_1_0/src/spi_clk_div.vhd" \
+"../../../../SPI_Master_1_0/src/spi_shift_reg.vhd" \
+"../../../../SPI_Master_1_0/src/spi_cs_ctrl.vhd" \
+"../../../../SPI_Master_1_0/src/spi_fsm.vhd" \
+"../../../../SPI_Master_1_0/src/spi_master.vhd" \
+"../../../../SPI_Master_1_0/hdl/SPI_Master_v1_0_S00_AXI.vhd" \
+"../../../../SPI_Master_1_0/src/tb.vhd" \
+
+# Do not sort compile order
+nosort
